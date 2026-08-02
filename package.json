@@ -1,0 +1,9 @@
+{
+  "name": "assignment-real-time",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix gallery-app run dev",
+    "build": "npm --prefix gallery-app run build",
+    "preview": "npm --prefix gallery-app run preview"
+  }
+}
